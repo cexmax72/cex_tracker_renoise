@@ -9,4 +9,5 @@ run_lua() {
 run_lua generatore-pattern src test_engine
 run_lua generatore-pattern src test_tool
 run_lua ponte-claude tool test_json
+run_lua phrase-script src test_library
 cd "$root/ponte-claude" && node --test test/test_mcp.mjs

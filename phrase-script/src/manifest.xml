@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RenoiseScriptingTool doc_version="0">
+  <ApiVersion>6.2</ApiVersion>
+  <Id>com.xtracker.PhraseScript</Id>
+  <Version>1.0</Version>
+  <Author>X-Tracker</Author>
+  <Name>Libreria di phrase</Name>
+  <Category>Phrase Editor</Category>
+  <Description>Arpeggi, ritmi e sequenze generative come script per le phrase.</Description>
+</RenoiseScriptingTool>

@@ -7,6 +7,7 @@ Tool per Renoise 3.5 (API 6.2), provati su Windows con Renoise 3.5.5.
 | `generatore-pattern` | Ritmi euclidei, melodie casuali e caotiche, mutazioni |
 | `ponte-claude` | Permette a Claude di leggere e modificare il brano aperto |
 | `cdp-renoise` | Elabora i campioni con i programmi CDP: spettro, waveset, tempo |
+| `phrase-script` | Arpeggi, ritmi e sequenze generative che suonano dal vivo |
 | `dist` | I pacchetti `.xrnx` pronti da installare |
 
 ## Installazione
@@ -17,6 +18,7 @@ Trascina i file `.xrnx` della cartella `dist` sulla finestra di Renoise.
 - **Ponte Claude**: parte da solo con Renoise. Si spegne e riaccende da
   Tools > Ponte Claude attivo.
 - **Processi CDP**: menu Tools > Processi CDP, o tasto destro nell'editor dei campioni.
+- **Libreria di phrase**: menu Tools > Libreria di phrase.
 
 ## Collegare Claude
 
@@ -46,6 +48,23 @@ suono prodotto può durare al massimo 180 secondi.
 
 I processi sono descritti in `cdp-renoise/src/processes.lua`: per aggiungerne uno basta una
 voce nella tabella.
+
+## Libreria di phrase
+
+Quattordici script per le phrase di Renoise 3.5. Scegline uno, aggiungilo allo strumento
+selezionato e tieni premuto un tasto: il tasto è la fondamentale. I parametri si trovano
+nell'editor delle phrase e si possono cambiare mentre suona. Da lì si può anche trasformare
+lo script in un pattern normale e ritoccarlo a mano.
+
+- **Arpeggi**: di accordo, polimetrico, probabile.
+- **Ritmi**: euclideo con note fantasma, hi-hat vivo, break spezzato, palla che rimbalza,
+  automa cellulare.
+- **Sequenze**: macchina di Turing, mappa logistica, orbita di Hénon, basso acido, accordi
+  alla deriva, fasi.
+
+Il codice in `phrase-script/src/script` è commentato, con idee "DA PROVARE" in fondo a ogni
+file. Per aggiungere uno script, metti il file nella cartella e il nome in `CATALOG`
+(`phrase-script/src/main.lua`).
 
 ## Sviluppo
 
