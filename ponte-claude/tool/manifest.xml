@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RenoiseScriptingTool doc_version="0">
+  <ApiVersion>6.2</ApiVersion>
+  <Id>com.xtracker.PonteClaude</Id>
+  <Version>1.0</Version>
+  <Author>X-Tracker</Author>
+  <Name>Ponte Claude</Name>
+  <Category>Networking</Category>
+  <Description>Permette a Claude di leggere e modificare il brano aperto. Ascolta solo su questo computer.</Description>
+</RenoiseScriptingTool>

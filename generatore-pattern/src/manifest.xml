@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RenoiseScriptingTool doc_version="0">
+  <ApiVersion>6.2</ApiVersion>
+  <Id>com.xtracker.GeneratorePattern</Id>
+  <Version>1.0</Version>
+  <Author>X-Tracker</Author>
+  <Name>Generatore di pattern</Name>
+  <Category>Pattern Editor</Category>
+  <Description>Ritmi euclidei, melodie casuali e caotiche, mutazioni.</Description>
+</RenoiseScriptingTool>
