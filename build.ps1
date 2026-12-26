@@ -19,3 +19,4 @@ New-ToolPackage "com.xtracker.GeneratorePattern" "$PSScriptRoot\generatore-patte
 # Il ponte usa lo stesso motore generativo
 New-ToolPackage "com.xtracker.PonteClaude" @("$PSScriptRoot\ponte-claude\tool\*",
     "$PSScriptRoot\generatore-pattern\src\engine.lua")
+New-ToolPackage "com.xtracker.CDP" "$PSScriptRoot\cdp-renoise\src\*"

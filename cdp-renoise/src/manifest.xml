@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RenoiseScriptingTool doc_version="0">
+  <ApiVersion>6.2</ApiVersion>
+  <Id>com.xtracker.CDP</Id>
+  <Version>1.0</Version>
+  <Author>X-Tracker</Author>
+  <Name>Processi CDP</Name>
+  <Category>Sample Editor</Category>
+  <Description>Elabora i campioni con i programmi del Composers Desktop Project (da installare a parte).</Description>
+</RenoiseScriptingTool>

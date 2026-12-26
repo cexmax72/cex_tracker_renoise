@@ -6,6 +6,7 @@ Tool per Renoise 3.5 (API 6.2), provati su Windows con Renoise 3.5.5.
 | --- | --- |
 | `generatore-pattern` | Ritmi euclidei, melodie casuali e caotiche, mutazioni |
 | `ponte-claude` | Permette a Claude di leggere e modificare il brano aperto |
+| `cdp-renoise` | Elabora i campioni con i programmi CDP: spettro, waveset, tempo |
 | `dist` | I pacchetti `.xrnx` pronti da installare |
 
 ## Installazione
@@ -15,6 +16,7 @@ Trascina i file `.xrnx` della cartella `dist` sulla finestra di Renoise.
 - **Generatore di pattern**: menu Tools > Generatore di pattern.
 - **Ponte Claude**: parte da solo con Renoise. Si spegne e riaccende da
   Tools > Ponte Claude attivo.
+- **Processi CDP**: menu Tools > Processi CDP, o tasto destro nell'editor dei campioni.
 
 ## Collegare Claude
 
@@ -31,9 +33,25 @@ modifica al brano si annulla con Ctrl+Z.
 Variabili facoltative: `RENOISE_LIBRARY` aggiunge cartelle alla ricerca di strumenti e
 campioni (separate da `;`), `RENOISE_TIMEOUT` è l'attesa massima in millisecondi.
 
+## Processi CDP
+
+Servono i programmi del [Composers Desktop Project](https://www.composersdesktop.com), da
+installare a parte. Il tool li cerca nel PATH; altrimenti si indica la cartella che contiene
+`pvoc.exe` con il pulsante *CDP...*. Funziona solo su Windows.
+
+Seleziona un campione, scegli un processo e premi *Elabora*. Il risultato diventa un nuovo
+strumento, un altro campione dello stesso strumento oppure sostituisce l'originale. Renoise
+resta utilizzabile durante il lavoro: la finestra "CDP" ridotta a icona non va chiusa. Il
+suono prodotto può durare al massimo 180 secondi.
+
+I processi sono descritti in `cdp-renoise/src/processes.lua`: per aggiungerne uno basta una
+voce nella tabella.
+
 ## Sviluppo
 
 - `run-tests.sh` (da Git Bash): test senza Renoise aperto.
+- `node cdp-renoise/test/run_cdp.mjs CARTELLA_CDP`: esegue ogni processo con i veri programmi
+  CDP, ai valori minimi, predefiniti e massimi.
 - `node ponte-claude/test/live.mjs --brano-vuoto`: prova nel Renoise vero. Modifica il brano
   aperto, usarla solo su uno vuoto.
 - `build.ps1`: ricrea i pacchetti in `dist`. Il motore generativo
